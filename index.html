@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sushant Gowda | Portfolio</title>
+<meta name="description" content="Portfolio of Sushant Gowda, first-semester ECE student at KLE Technological University: projects, Linux commands, Python concepts and group project.">
+<style>
+:root{--bg:#fbfaf7;--fg:#141414;--mut:#555;--acc:#b8402a;--card:#fff;--line:#dcd8cf;--code:#f3f0e8}
+@media(prefers-color-scheme:dark){:root{--bg:#141210;--fg:#f1eee8;--mut:#aaa59b;--acc:#ff7a5f;--card:#1d1a17;--line:#3a352f;--code:#25211d}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+code,pre{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+nav{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:4px;overflow-x:auto;padding:10px 4vw;white-space:nowrap}
+nav a{color:var(--mut);text-decoration:none;font-size:14px;font-weight:600;padding:6px 12px;border-radius:8px}nav a:hover,nav a.on{color:var(--acc);background:color-mix(in srgb,var(--acc) 10%,transparent)}
+header,section,footer{max-width:1000px;margin:auto;padding:0 5vw}
+header{padding-top:56px;padding-bottom:28px;border-bottom:3px solid var(--acc);max-width:none;margin:0;padding-left:max(5vw,calc((100vw - 1000px)/2 + 5vw));padding-right:5vw}
+.kick{letter-spacing:.3em;font-weight:800;font-size:13px;color:var(--acc)}
+h1{font-size:clamp(40px,9vw,76px);line-height:1.05;margin:6px 0 10px;font-weight:800}h1 span{color:var(--acc)}
+.sub{margin:0;font-size:19px}.tag{color:var(--mut);max-width:520px;margin:6px 0 0}
+section{padding-top:44px}h2{font-size:30px;margin:0 0 20px;font-weight:800}h2:after{content:"";display:block;width:40px;height:4px;background:var(--acc);margin-top:8px;border-radius:2px}
+h3{font-size:19px;margin:0 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--acc);border-radius:10px;padding:18px 22px;transition:.2s}.card:hover{transform:translateY(-3px);box-shadow:0 8px 24px #0002}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.pills{display:flex;flex-wrap:wrap;gap:10px}.pills span{background:var(--card);border:1px solid var(--line);border-bottom:3px solid var(--acc);border-radius:8px;padding:6px 14px;font-weight:700;font-size:15px}
+.badge{display:inline-block;background:var(--acc);color:#fff;font-size:13px;font-weight:700;padding:2px 10px;border-radius:6px;margin-bottom:8px}.card p{margin:4px 0}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:15px}th{background:var(--code);text-align:left;font-size:13px;text-transform:uppercase;letter-spacing:.05em}th,td{padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}tr:last-child td{border-bottom:0}
+td code,.u code{background:var(--code);padding:2px 7px;border-radius:5px;font-size:13.5px;display:inline-block;margin:2px 4px 2px 0}td:first-child code{color:var(--acc);font-weight:700;background:none;padding:0}
+.filter{width:100%;max-width:360px;padding:10px 14px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;margin-bottom:14px}
+pre{position:relative;background:var(--code);border:1px solid var(--line);border-radius:8px;padding:14px 16px;overflow-x:auto;font-size:14px;line-height:1.5;margin:10px 0 0}
+.cp{position:absolute;top:8px;right:8px;font:600 12px system-ui;background:var(--card);color:var(--acc);border:1px solid var(--line);border-radius:6px;padding:3px 9px;cursor:pointer}
+.team{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0}.team div{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:30px;padding:6px 16px 6px 6px}.team b{background:var(--acc);color:#fff;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:13px}
+.sub2{font-size:22px;margin:30px 0 10px;font-weight:700}
+.links{display:flex;gap:12px;flex-wrap:wrap}.links a{color:var(--acc);font-weight:700;text-decoration:none;border:1px solid var(--acc);border-radius:8px;padding:8px 16px}.links a:hover{background:var(--acc);color:#fff}
+footer{padding:50px 5vw 40px;color:var(--mut);font-size:14px;text-align:center}
+.rv{opacity:0;transform:translateY(18px);transition:.6s}.rv.v{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}*{transition:none!important}}
+</style>
+</head>
+<body>
+<nav id="nav"></nav>
+<header id="top">
+  <div class="kick">PORTFOLIO</div>
+  <h1>Sushant <span>Gowda</span></h1>
+  <p class="sub">Engineering student, Electronics and Communication</p>
+  <p class="tag">Part electronics, part software, always curious. I turn coursework into things that actually run.</p>
+</header>
+
+<section id="about" class="rv"><h2>About me</h2>
+<p>I am a first-semester Electronics and Communication Engineering (ECE) student interested in learning new technologies and developing practical solutions.</p></section>
+
+<section id="education" class="rv"><h2>Education</h2>
+<div class="card"><h3>Bachelor of Engineering</h3><p>KLE Technological University</p><p>Branch: ECE</p><p>Currently in 1st semester</p><p>Years: 2026–2030</p></div></section>
+
+<section id="skills" class="rv"><h2>Skills</h2><div class="pills" id="skl"></div></section>
+
+<section id="projects" class="rv"><h2>Projects</h2><div class="grid">
+<div class="card"><span class="badge">In progress</span><h3>High-temperature readings from ESP32 datasets</h3><p>Group project: a Linux-based Python system that identifies high-temperature readings in ESP32 datasets.</p></div>
+<div class="card"><span class="badge">Add status</span><h3>PCB design</h3><p>Describe the circuit, design and implementation.</p></div>
+<div class="card"><span class="badge">Add status</span><h3>Programming project</h3><p>Describe the problem your project solves.</p></div></div></section>
+
+<section id="certifications" class="rv"><h2>Certifications</h2><div class="card"><p>Add NPTEL, SWAYAM and other certificates here.</p></div></section>
+
+<section id="achievements" class="rv"><h2>Achievements</h2><div class="card"><p>Add awards, competitions, workshops and activities here.</p></div></section>
+
+<section id="outcomes" class="rv"><h2>Course outcomes</h2><div class="tw"><table><thead><tr><th>CO</th><th>Outcome</th><th>Where it appears here</th></tr></thead><tbody id="co"></tbody></table></div></section>
+
+<section id="linux" class="rv"><h2>Linux commands</h2><input class="filter" id="q" placeholder="Search commands…" aria-label="Search commands"><div class="tw"><table><thead><tr><th>Command</th><th>Purpose</th><th>Usage</th></tr></thead><tbody id="lx"></tbody></table></div></section>
+
+<section id="python" class="rv"><h2>Python concepts</h2><div class="grid" id="py"></div></section>
+
+<section id="group" class="rv"><h2>Group project</h2>
+<h3 class="sub2" style="margin-top:0">Overview</h3>
+<p><b>Project title:</b> Linux-Based Python Project for Identifying High-Temperature Readings from ESP32 Datasets</p>
+<p><b>Team members:</b></p>
+<div class="team"><div><b>SG</b>Sushant Gowda</div><div><b>GS</b>Gajula Srishant</div><div><b>YM</b>Yoganand Maran</div><div><b>SK</b>Srujan Kulkarni</div></div>
+<p><b>My contribution:</b> Describe your part of the work.</p>
+<h3 class="sub2">Project structure and directory organisation</h3><div id="tree"></div>
+<h3 class="sub2">Linux commands used during implementation</h3><div id="used"></div>
+<h3 class="sub2">Git repository details and version control</h3>
+<p><b>Repository URL:</b> https://github.com/your-team/your-repo</p>
+<p><b>Branching:</b> main for stable code, one feature branch per task.</p><div id="git"></div>
+<div class="tw" style="margin-top:16px"><table><thead><tr><th>Date</th><th>Commit message</th><th>Activity</th></tr></thead><tbody><tr><td>DD/MM</td><td>Initial commit</td><td>Created repository and README</td></tr><tr><td>DD/MM</td><td>Add feature X</td><td>Merged branch via pull request</td></tr></tbody></table></div>
+<h3 class="sub2">Other tools, commands and concepts used</h3>
+<div class="card u"><p><b>Python:</b> modules, functions, file handling, exception handling</p><p><b>Tools:</b> VS Code or vim, GitHub, pip, virtual environments (<code>python3 -m venv venv</code>)</p><p><b>Concepts:</b> pull requests, code review, merge conflicts, README documentation</p></div></section>
+
+<section id="contact" class="rv"><h2>Contact me</h2>
+<div class="links"><a href="mailto:your-id@kletech.ac.in">Email: your-id@kletech.ac.in</a><a href="#">LinkedIn: My LinkedIn profile</a><a href="#">GitHub: My GitHub profile</a></div></section>
+<footer>© 2026 Sushant Gowda. All rights reserved.</footer>
+
+<script>
+const $=s=>document.querySelector(s),esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+const cb=c=>`<pre><button class="cp" data-c="${esc(c).replace(/"/g,"&quot;")}">Copy</button><code>${esc(c)}</code></pre>`;
+$("#skl").innerHTML=["C programming","Python","Linux","Git","HTML","CSS","Communication","Problem solving"].map(s=>`<span>${s}</span>`).join("");
+$("#co").innerHTML=[["CO1","Use basic Linux commands to work with files, directories and processes.","Linux commands"],["CO2","Write shell commands using pipes, redirection and permissions.","Linux commands, group project"],["CO3","Apply Python programming constructs to solve problems.","Python concepts"],["CO4","Build and manage a small project using Git and Linux tools.","Group project"]].map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join("");
+const L=[["pwd","Print the current working directory","pwd"],["ls","List files and directories","ls -la (long format, include hidden)"],["cd","Change directory","cd /home/user/project | cd .. | cd ~"],["mkdir","Create directories","mkdir -p src/utils"],["touch","Create an empty file or update its timestamp","touch notes.txt"],["cp","Copy files or directories","cp a.txt b.txt | cp -r dir1 dir2"],["mv","Move or rename files","mv old.txt new.txt"],["rm","Remove files or directories","rm file.txt | rm -r folder"],["cat","Display file contents","cat file.txt"],["less","View a file page by page","less /var/log/syslog"],["head / tail","Show the start or end of a file","head -n 5 f.txt | tail -f app.log"],["echo","Print text or write to a file",'echo "Hello" > hello.txt'],["grep","Search text using patterns",'grep -rn "error" logs/'],["find","Search for files by name, type or size",'find . -name "*.py"'],["wc","Count lines, words and characters","wc -l file.txt"],["sort / uniq","Sort lines and remove duplicates","sort names.txt | uniq"],["| (pipe)","Send one command’s output to another","ls | grep py"],["> and >>","Redirect output (overwrite / append)","ls > files.txt | date >> log.txt"],["chmod","Change file permissions","chmod 755 script.sh | chmod +x run.sh"],["chown","Change file owner","sudo chown user:group file"],["sudo","Run a command as administrator","sudo apt update"],["apt","Install and manage packages (Debian/Ubuntu)","sudo apt install git"],["ps","Show running processes","ps aux"],["top / htop","Monitor processes live","top"],["kill","Stop a process by PID","kill -9 1234"],["df / du","Check disk and folder usage","df -h | du -sh folder"],["tar","Archive and compress files","tar -czf a.tar.gz dir/ | tar -xzf a.tar.gz"],["man","Open the manual of a command","man ls"],["history","Show previously run commands","history | tail"],["whoami","Show the current user","whoami"],["uname","Show system information","uname -a"]];
+const rl=f=>$("#lx").innerHTML=L.filter(r=>r.join(" ").toLowerCase().includes(f)).map(r=>`<tr><td><code>${esc(r[0])}</code></td><td>${esc(r[1])}</td><td>${r[2].split(" | ").map(u=>`<code>${esc(u)}</code>`).join(" ")}</td></tr>`).join("")||'<tr><td colspan="3">No matching command.</td></tr>';
+rl("");$("#q").oninput=e=>rl(e.target.value.toLowerCase());
+const P=[["Variables and data types","Python is dynamically typed. A variable gets its type from the value assigned. Common types are int, float, str, bool.",'age = 20\nname = "Linux"\nprint(type(age), type(name))'],["Strings and f-strings","Strings are immutable sequences of characters with many built-in methods.",'s = "hello"\nprint(s.upper(), s[1:3], len(s))\nprint(f"Name: {s.title()}")'],["Lists, tuples, sets, dicts","List: ordered and mutable. Tuple: ordered and immutable. Set: unique items. Dict: key-value pairs.",'nums = [3, 1, 2]\nnums.append(4)\nd = {"os": "Linux"}\nprint(sorted(nums), d["os"])'],["Conditionals","Use if, elif and else to choose between code paths.",'n = 7\nif n % 2 == 0:\n    print("even")\nelse:\n    print("odd")'],["Loops","for iterates over a sequence; while repeats until a condition fails.","for i in range(3):\n    print(i)\nwhile n > 5:\n    n -= 1"],["Functions","Reusable blocks of code defined with def. They take parameters and return values.","def add(a, b=0):\n    return a + b\nprint(add(2, 3))"],["File handling","Use with open() to read and write files safely; the file closes automatically.",'with open("n.txt", "w") as f:\n    f.write("hi")\nwith open("n.txt") as f:\n    print(f.read())'],["Exception handling","try/except stops a runtime error from crashing the program.",'try:\n    x = 1 / 0\nexcept ZeroDivisionError:\n    print("cannot divide by 0")'],["Modules and os/sys","Import modules to reuse code. os and sys connect Python to the operating system.",'import os\nprint(os.getcwd())\nprint(os.listdir("."))'],["Classes and objects","Classes bundle data and behaviour. Objects are instances of a class.",'class Dog:\n    def __init__(self, n):\n        self.n = n\n    def bark(self):\n        return self.n + " says woof"\nprint(Dog("Rex").bark())']];
+$("#py").innerHTML=P.map(p=>`<div class="card"><h3>${p[0]}</h3><p>${p[1]}</p>${cb(p[2])}</div>`).join("");
+$("#tree").innerHTML=cb("project/\n├── README.md\n├── requirements.txt\n├── .gitignore\n├── src/\n│   ├── main.py\n│   └── utils.py\n├── data/\n│   └── input.csv\n├── scripts/\n│   └── run.sh\n├── tests/\n│   └── test_utils.py\n└── docs/\n    └── report.md");
+$("#used").innerHTML=cb('mkdir -p project/{src,data,scripts,tests,docs}\ntouch README.md .gitignore\nchmod +x scripts/run.sh\ngrep -rn "TODO" src/\ntar -czf project.tar.gz project/\n./scripts/run.sh | tee output.log');
+$("#git").innerHTML=cb('git clone <repo-url>\ngit checkout -b feature/login\ngit add src/main.py\ngit commit -m "Add input validation"\ngit push origin feature/login\ngit pull origin main\ngit merge feature/login\ngit log --oneline --graph');
+const N=[["about","About"],["education","Education"],["skills","Skills"],["projects","Projects"],["outcomes","Outcomes"],["linux","Linux"],["python","Python"],["group","Group project"],["contact","Contact"]];
+$("#nav").innerHTML=N.map(n=>`<a href="#${n[0]}">${n[1]}</a>`).join("");
+document.addEventListener("click",e=>{const b=e.target;if(b.classList.contains("cp")){navigator.clipboard&&navigator.clipboard.writeText(b.dataset.c).then(()=>{b.textContent="Copied";setTimeout(()=>b.textContent="Copy",1200)},()=>{})}});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("v");document.querySelectorAll("#nav a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")=="#"+e.target.id))}}),{threshold:.15});
+document.querySelectorAll("section").forEach(s=>io.observe(s));
+</script>
+</body>
+</html>
